@@ -9,5 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function Layout({ children }: Readonly<{ children: ReactNode }>) {
-  return <html lang="nb"><body id="topp">{children}</body></html>;
+  return <html lang="nb"><body>{children}</body></html>;
 }
